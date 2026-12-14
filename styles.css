@@ -737,3 +737,164 @@ body.preloading {
   height:1px!important;
   overflow:hidden!important;
 }
+
+/* =====================================================
+   RESPONSIVE GLOBAL — TABLET, MÓVIL Y PANTALLAS PEQUEÑAS
+   Ajustes de adaptación sin alterar la identidad visual.
+   ===================================================== */
+html, body { width:100%; max-width:100%; overflow-x:clip; }
+img, video, iframe, svg { max-width:100%; }
+img, video { height:auto; }
+.container { min-width:0; }
+.container > *, .hero-layout > *, .page-hero-layout > *,
+.content-grid > *, .split > *, .footer-grid > *, .lawyer-profile > * { min-width:0; }
+button, .btn, a { -webkit-tap-highlight-color:transparent; }
+input, select, textarea { max-width:100%; }
+
+@media (max-width: 1100px) {
+  .nav-wrap { gap:18px; }
+  .brand { min-width:0; flex:0 1 auto; }
+  .brand-logo { width:clamp(175px,22vw,220px); }
+  .nav-links { gap:clamp(10px,1.5vw,18px); font-size:12px; }
+  .nav-links .nav-cta { padding:10px 15px; }
+  .footer-grid { gap:28px; }
+  .content-grid { gap:32px; }
+}
+
+@media (max-width: 900px) {
+  .container { width:min(100% - 40px, 760px); }
+  .nav-wrap { height:82px; }
+  .brand-logo { width:210px; max-height:66px; }
+  .menu-toggle { display:flex; align-items:center; justify-content:center; min-width:44px; min-height:44px; }
+  .nav-links { top:82px; left:0; right:0; max-height:calc(100dvh - 124px); overflow-y:auto; }
+  body.contact-bar-hidden .nav-links { max-height:calc(100dvh - 82px); }
+  .home-grafica .hero-layout { grid-template-columns:minmax(0,1fr); gap:30px; }
+  .home-grafica .hero-layout > * { width:100%; }
+  .hero-content { max-width:100%; }
+  .hero h1 { font-size:clamp(40px,7vw,62px); }
+  .page-hero-layout { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .content-grid { grid-template-columns:minmax(0,1fr); }
+  .side-box { width:100%; }
+  .split { grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px; }
+  .cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .lawyer-profile { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:28px; }
+  .graphic-panel strong { padding:0 28px 30px; }
+}
+
+@media (max-width: 700px) {
+  :root { --contact-bar-height:58px; }
+  .contact-topbar-inner { gap:4px 14px; padding:5px 12px; }
+  .topbar-item { font-size:10px; }
+  .nav-wrap { height:76px; }
+  .nav-links { top:76px; }
+  .brand-logo { width:clamp(165px,48vw,195px); max-height:60px; }
+  .home-grafica .hero-layout { display:flex; flex-direction:column; align-items:stretch; }
+  .hero { padding:76px 0 68px; }
+  .hero h1 { font-size:clamp(36px,9vw,52px); line-height:1.08; overflow-wrap:anywhere; }
+  .hero p { font-size:16px; }
+  .hero-content:after { display:none; }
+  .hero-note { gap:10px 18px; }
+  .page-hero { padding:48px 0; }
+  .page-hero h1 { font-size:clamp(32px,8vw,44px); overflow-wrap:anywhere; }
+  .section { padding:58px 0; }
+  .section-heading { margin-bottom:28px; }
+  .section-heading h2 { font-size:clamp(28px,7vw,38px); }
+  .split, .lawyer-profile { grid-template-columns:minmax(0,1fr); }
+  .split { gap:26px; }
+  .cards { grid-template-columns:minmax(0,1fr); }
+  .card { min-height:0; }
+  .visual-panel { min-height:270px; padding:30px; }
+  .visual-panel strong { font-size:27px; }
+  .form-shell { padding:26px 20px; }
+  .form-grid { grid-template-columns:minmax(0,1fr); }
+  .field.full { grid-column:auto; }
+  .field input, .field select, .field textarea { min-height:48px; font-size:16px; }
+  .field textarea { min-height:135px; }
+  .footer-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .footer-bottom { align-items:flex-start; }
+  .graphic-panel img { max-height:220px; }
+  .graphic-panel strong { padding:0 22px 24px; font-size:23px; }
+  .card-graphic { gap:12px; }
+  .card-graphic img { width:64px; height:64px; flex:0 0 64px; }
+  .lawyer-profile { padding:24px 18px; }
+  .lawyer-photo-wrap { max-width:min(280px,82%); }
+  .lawyer-copy h2 { font-size:clamp(29px,7vw,36px); }
+  .whatsapp-float { width:56px; height:56px; right:14px; bottom:14px; }
+  .feature-video { width:100%; }
+}
+
+@media (max-width: 420px) {
+  .container { width:calc(100% - 28px); }
+  .contact-topbar-inner { column-gap:9px; }
+  .topbar-item { font-size:9px; gap:5px; }
+  .topbar-item svg { width:12px; height:12px; flex-basis:12px; }
+  .brand-logo { width:clamp(145px,46vw,175px); }
+  .nav-wrap { gap:8px; }
+  .hero { padding:64px 0 58px; }
+  .hero h1 { font-size:clamp(32px,9vw,39px); }
+  .eyebrow { font-size:9px; letter-spacing:.16em; gap:8px; }
+  .eyebrow:before { width:18px; }
+  .actions { flex-direction:column; align-items:stretch; }
+  .actions .btn { width:100%; text-align:center; }
+  .hero-note { flex-direction:column; gap:8px; }
+  .section { padding:48px 0; }
+  .form-shell { padding:22px 15px; }
+  .visual-panel { min-height:235px; padding:24px; }
+  .footer-grid { padding-bottom:30px; }
+  .whatsapp-float { width:52px; height:52px; }
+}
+
+@media (max-width: 340px) {
+  .brand-logo { width:138px; }
+  .menu-toggle { min-width:38px; }
+  .container { width:calc(100% - 24px); }
+  .topbar-item { font-size:8px; }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .contact-topbar { display:none; }
+  body { padding-top:0; }
+  .site-header { top:0; }
+  .nav-links { max-height:calc(100dvh - 76px); }
+  .hero { padding-top:48px; padding-bottom:48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; }
+}
+
+/* CORRECCIÓN iPHONE: la figura del hero conservaba el margen
+   predeterminado del navegador (40px), desplazando la ilustración. */
+.home-grafica .hero-art {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  justify-self: stretch;
+  overflow: hidden;
+}
+
+.home-grafica .hero-art img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 700px) {
+  .home-grafica .hero-art {
+    width: 100%;
+    margin-inline: 0;
+  }
+  .home-grafica .hero-art img {
+    width: 100%;
+    height: auto;
+  }
+}
