@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300">
+ <defs><style>.trace{stroke-dasharray:600;animation:trace 1.65s .2s ease both}@keyframes trace{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style></defs>
+ <circle cx="235" cy="150" r="116" fill="#8394A6" fill-opacity=".12"/>
+ <circle cx="235" cy="150" r="133" fill="none" stroke="#8394A6" stroke-opacity=".5" stroke-width="1"/>
+ <path class="trace" d="M39 228C96 260 151 254 205 222C259 189 297 120 359 97C386 87 409 91 429 110" stroke="#D1875B" stroke-width="2" stroke-linecap="round" fill="none" opacity=".8"/>
+ <circle cx="39" cy="228" r="4" fill="#D1875B"/><circle cx="429" cy="110" r="4" fill="#D1875B"/>
+ <path d="M169 66h93l42 42v128H169Z" stroke="#F7F4EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M262 66v42h42M187 133h92M187 158h92M187 183h52" stroke="#8394A6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="m268 203 13 13 27-31" stroke="#D1875B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <g fill="#D1875B"><circle cx="89" cy="90" r="3"/><circle cx="365" cy="236" r="4"/></g>
+ </svg>
